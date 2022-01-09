@@ -10,4 +10,4 @@
 
 회의록
 ---
-[2차 스프린트 01-09 회의록]()
+[2차 스프린트 01-09 회의록](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-01-09(%EC%9D%BC)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
