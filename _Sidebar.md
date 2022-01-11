@@ -15,3 +15,7 @@
 코드 리뷰
 ---
 [2차 스프린트 01-09 코드리뷰]()
+
+dev-API 문서
+---
+[Swagger - GIST 청원 사이트 API](http://dev-api.gist-petition.com/swagger-ui/index.html) 
