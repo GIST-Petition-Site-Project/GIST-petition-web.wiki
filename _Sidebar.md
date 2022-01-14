@@ -19,6 +19,7 @@
 코드 리뷰
 ---
 [2차 스프린트 01-09 코드리뷰](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-01-09-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
+[2차 스프린트 01-13 코드리뷰](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-01-09-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 
 dev-API 문서
 ---
