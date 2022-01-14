@@ -8,6 +8,10 @@
 - [leejimin-gist's](https://rigorous-romano-11f.notion.site/Virtual-DOM-fb91ca03e6c1419f9dfe37bed8ab8ff1)  
 - [choi2021's](https://choi2021.github.io/)  
 
+팀 컨벤션
+---
+[커밋 메세지](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80)
+
 회의록
 ---
 [2차 스프린트 01-09 회의록](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-01-09(%EC%9D%BC)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
