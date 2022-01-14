@@ -10,6 +10,7 @@
 
 팀 컨벤션
 ---
+[Git Process](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/Git-Process)
 [커밋 메세지](https://github.com/GIST-Petition-Site-Project/GIST-petition-web-ts/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80)
 
 회의록
