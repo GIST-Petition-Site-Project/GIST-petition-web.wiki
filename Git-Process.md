@@ -1,6 +1,6 @@
 ## Git Process
 
-* git pull
+* **git pull (개발 전에 무조건!!)**
 * git checkout -b branchName
 * 작업 진행
 * git push
